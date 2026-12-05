@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">FolioScan</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_documents">Documentos</string>
+    <string name="nav_tools">Herramientas</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Escáner local y privado</string>
+    <string name="home_scan_cta_title">Escanear documento</string>
+    <string name="home_scan_cta_subtitle">Detección automática de bordes y corrección de perspectiva</string>
+    <string name="home_import_gallery">Galería</string>
+    <string name="home_import_files">Importar archivo</string>
+    <string name="home_search_hint">Buscar por nombre o texto OCR…</string>
+    <string name="home_favorites">Favoritos</string>
+    <string name="home_folders">Carpetas</string>
+    <string name="home_recent_docs">Recientes</string>
+    <string name="home_see_all">Ver todo</string>
+    <string name="home_empty_title">Tu biblioteca está lista</string>
+    <string name="home_empty_subtitle">Escanea hojas físicas o importa imágenes, PDF y documentos Word. Todo se guarda localmente en tu dispositivo.</string>
+
+    <!-- Documents -->
+    <string name="docs_all">Todos</string>
+    <string name="docs_new_folder">Nueva carpeta</string>
+    <string name="docs_sort_date">Más recientes</string>
+    <string name="docs_sort_modified">Última modificación</string>
+    <string name="docs_sort_name">Nombre (A–Z)</string>
+    <string name="docs_pages_count">%1$d pág.</string>
+    <string name="docs_rename">Renombrar</string>
+    <string name="docs_move_folder">Mover a carpeta</string>
+    <string name="docs_delete">Eliminar</string>
+    <string name="docs_share">Compartir</string>
+    <string name="docs_print">Imprimir</string>
+    <string name="docs_export">Exportar</string>
+    <string name="docs_ocr">Extraer texto (OCR)</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Escáner inteligente</string>
+    <string name="scanner_auto_edges">Bordes auto</string>
+    <string name="scanner_auto_capture">Captura auto</string>
+    <string name="scanner_manual_capture">Manual</string>
+    <string name="scanner_detecting">Buscando bordes del documento…</string>
+    <string name="scanner_hold_steady">Mantén firme para capturar…</string>
+    <string name="scanner_ready">Documento detectado</string>
+    <string name="scanner_permission_title">Permiso de cámara necesario</string>
+    <string name="scanner_permission_body">FolioScan necesita acceso a la cámara únicamente para digitalizar tus documentos de forma local. También puedes importar imágenes desde la galería.</string>
+    <string name="scanner_grant_permission">Permitir cámara</string>
+    <string name="scanner_finish_batch">Revisar (%1$d)</string>
+
+    <!-- Filters -->
+    <string name="filter_original">Original</string>
+    <string name="filter_enhanced_color">Color mejorado</string>
+    <string name="filter_document">Documento</string>
+    <string name="filter_black_white">Blanco y negro</string>
+    <string name="filter_grayscale">Escala de grises</string>
+    <string name="filter_photo">Foto</string>
+    <string name="filter_whiteboard">Pizarra</string>
+    <string name="filter_high_contrast">Alto contraste</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Editor de páginas</string>
+    <string name="editor_crop">Recortar</string>
+    <string name="editor_filters">Filtros</string>
+    <string name="editor_adjust">Ajustes</string>
+    <string name="editor_pages">Páginas</string>
+    <string name="editor_brightness">Brillo</string>
+    <string name="editor_contrast">Contraste</string>
+    <string name="editor_rotation">Giro libre</string>
+    <string name="editor_rotate_90">Rotar 90°</string>
+    <string name="editor_duplicate">Duplicar</string>
+    <string name="editor_retake">Repetir</string>
+    <string name="editor_add_page">Añadir página</string>
+    <string name="editor_save_export">Guardar y exportar</string>
+
+    <!-- Export -->
+    <string name="export_title">Guardar y exportar</string>
+    <string name="export_file_name">Nombre del documento</string>
+    <string name="export_folder">Carpeta de destino</string>
+    <string name="export_quality">Calidad de exportación</string>
+    <string name="export_page_size">Tamaño de página</string>
+    <string name="export_format">Formato de salida</string>
+    <string name="export_save_library">Guardar en biblioteca</string>
+    <string name="export_save_and_share">Exportar y compartir</string>
+    <string name="export_save_to_device">Guardar archivo en el dispositivo</string>
+
+    <!-- OCR -->
+    <string name="ocr_title">Reconocimiento OCR</string>
+    <string name="ocr_language">Idioma del documento</string>
+    <string name="ocr_extracting">Reconociendo texto localmente…</string>
+    <string name="ocr_copy">Copiar texto</string>
+    <string name="ocr_copied">Texto copiado al portapapeles</string>
+    <string name="ocr_search_hint">Buscar palabra en el texto…</string>
+    <string name="ocr_export_word">Exportar a Word (.docx)</string>
+    <string name="ocr_export_txt">Exportar a Texto (.txt)</string>
+    <string name="ocr_export_rtf">Exportar a RTF (.rtf)</string>
+
+    <!-- Tools -->
+    <string name="tools_title">Herramientas</string>
+    <string name="tools_pdf_merge">Combinar PDFs</string>
+    <string name="tools_pdf_split">Dividir PDF</string>
+    <string name="tools_pdf_reorder">Reordenar y eliminar páginas</string>
+    <string name="tools_pdf_compress">Comprimir PDF</string>
+    <string name="tools_pdf_resize">Cambiar tamaño de página</string>
+    <string name="tools_images_to_pdf">Imágenes a PDF</string>
+    <string name="tools_scan_to_word">Escaneo a Word (.docx)</string>
+    <string name="tools_pdf_extract_text">Extraer texto de PDF</string>
+    <string name="tools_import_docs">Importar PDF / Word / Imagen</string>
+    <string name="tools_print">Imprimir documento</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_scanning">Escáner</string>
+    <string name="settings_export">Exportación predeterminada</string>
+    <string name="settings_privacy_title">Privacidad garantizada</string>
+    <string name="settings_privacy_body">Sin cuentas, sin inicio de sesión ni servidores externos. Todos tus documentos, filtros y reconocimientos OCR se procesan y guardan 100% localmente en este dispositivo.</string>
+</resources>

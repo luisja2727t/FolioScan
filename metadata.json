@@ -1,0 +1,6 @@
+{
+  "name": "FolioScan",
+  "description": "Escáner profesional de documentos 100% local y sin cuentas, con detección automática de bordes, corrección de perspectiva, filtros de mejora, OCR integrado y exportación a PDF, DOCX, DOC, RTF, TXT, JPG y PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
